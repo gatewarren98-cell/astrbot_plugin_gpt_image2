@@ -1,0 +1,6 @@
+name: astrbot_plugin_gpt_image2
+desc: Use OpenAI gpt-image-2 to generate and edit images in AstrBot.
+help: 输入 /gptimg 一只赛博风格的猫 生成图片；输入 /gptedit 并附带图片进行改图。
+version: v1.0.0
+author: Codex
+repo: ""

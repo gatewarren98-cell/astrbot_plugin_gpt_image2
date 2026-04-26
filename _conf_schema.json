@@ -1,0 +1,92 @@
+{
+  "api_key": {
+    "description": "OpenAI API Key；留空时读取环境变量 OPENAI_API_KEY。",
+    "type": "string",
+    "hint": "sk-...",
+    "obvious_hint": true
+  },
+  "base_url": {
+    "description": "OpenAI API Base URL，通常无需修改。",
+    "type": "string",
+    "default": "https://api.openai.com/v1"
+  },
+  "organization": {
+    "description": "可选：OpenAI Organization ID。",
+    "type": "string",
+    "default": ""
+  },
+  "project": {
+    "description": "可选：OpenAI Project ID。",
+    "type": "string",
+    "default": ""
+  },
+  "model": {
+    "description": "图像模型。",
+    "type": "string",
+    "default": "gpt-image-2"
+  },
+  "size": {
+    "description": "默认图片尺寸，可在命令里用 --size 覆盖。",
+    "type": "string",
+    "default": "1024x1024"
+  },
+  "quality": {
+    "description": "默认质量：auto、low、medium、high。",
+    "type": "string",
+    "default": "auto",
+    "options": ["auto", "low", "medium", "high"]
+  },
+  "output_format": {
+    "description": "默认输出格式：png、jpeg、webp。",
+    "type": "string",
+    "default": "png",
+    "options": ["png", "jpeg", "webp"]
+  },
+  "output_compression": {
+    "description": "jpeg/webp 输出压缩质量，0-100。",
+    "type": "int",
+    "default": 100
+  },
+  "background": {
+    "description": "默认背景：auto、opaque。gpt-image-2 不支持 transparent。",
+    "type": "string",
+    "default": "auto",
+    "options": ["auto", "opaque"]
+  },
+  "moderation": {
+    "description": "内容审核强度：auto 或 low。",
+    "type": "string",
+    "default": "auto",
+    "options": ["auto", "low"]
+  },
+  "n": {
+    "description": "默认一次生成张数，1-4。",
+    "type": "int",
+    "default": 1
+  },
+  "timeout": {
+    "description": "请求超时时间，秒。",
+    "type": "int",
+    "default": 180
+  },
+  "max_input_images": {
+    "description": "改图最多读取的输入图片数量。",
+    "type": "int",
+    "default": 4
+  },
+  "max_download_mb": {
+    "description": "下载外部图片 URL 的最大大小，MB。",
+    "type": "int",
+    "default": 50
+  },
+  "allow_external_urls": {
+    "description": "是否允许 --image 下载外部图片 URL。",
+    "type": "bool",
+    "default": true
+  },
+  "allow_local_image_paths": {
+    "description": "是否允许聊天命令传入机器人本机图片路径。默认关闭，避免泄露本机文件。",
+    "type": "bool",
+    "default": false
+  }
+}
